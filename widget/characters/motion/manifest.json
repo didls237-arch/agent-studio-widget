@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "unit": "pixel",
+  "cell": [
+    96,
+    96
+  ],
+  "sheet": [
+    384,
+    480
+  ],
+  "layout": "row-major, 0-based indexes; all pixels transparent except sprites",
+  "default_anchor": [
+    48,
+    90
+  ],
+  "desk_sit_anchor": [
+    48,
+    90
+  ],
+  "states": {
+    "walk": {
+      "row": 0,
+      "sequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "duration_ms": [
+        115,
+        115,
+        115,
+        115
+      ],
+      "loop": true,
+      "facing": "right; mirror horizontally for left"
+    },
+    "sitDown": {
+      "row": 1,
+      "sequence": [
+        0,
+        1
+      ],
+      "duration_ms": [
+        110,
+        130
+      ],
+      "loop": false,
+      "facing": "rear three-quarter"
+    },
+    "deskWork": {
+      "row": 1,
+      "sequence": [
+        2,
+        3
+      ],
+      "duration_ms": [
+        290,
+        290
+      ],
+      "loop": true,
+      "facing": "rear three-quarter"
+    },
+    "rest": {
+      "row": 2,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      "duration_ms": [
+        640,
+        300,
+        330,
+        430,
+        250,
+        320
+      ],
+      "loop": true,
+      "facing": "front three-quarter"
+    },
+    "stairs": {
+      "row": 3,
+      "sequence": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "duration_ms": [
+        125,
+        125,
+        125,
+        125
+      ],
+      "loop": true,
+      "facing": "right; mirror to face left"
+    },
+    "roundtable": {
+      "row": 4,
+      "sequence": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        3
+      ],
+      "duration_ms": [
+        650,
+        280,
+        420,
+        250,
+        420,
+        260
+      ],
+      "loop": true,
+      "facing": "front three-quarter"
+    }
+  },
+  "actors": {
+    "gyeol": {
+      "sheet": "frames/gyeol.png",
+      "desk_still": "frames/gyeol-desk.png",
+      "tint": "#3372d7"
+    },
+    "zero": {
+      "sheet": "frames/zero.png",
+      "desk_still": "frames/zero-desk.png",
+      "tint": "#793db0"
+    },
+    "ullim": {
+      "sheet": "frames/ullim.png",
+      "desk_still": "frames/ullim-desk.png",
+      "tint": "#398f81"
+    },
+    "sia": {
+      "sheet": "frames/sia.png",
+      "desk_still": "frames/sia-desk.png",
+      "tint": "#db677e"
+    },
+    "sion": {
+      "sheet": "frames/sion.png",
+      "desk_still": "frames/sion-desk.png",
+      "tint": "#e9b146"
+    },
+    "moa": {
+      "sheet": "frames/moa.png",
+      "desk_still": "frames/moa-desk.png",
+      "tint": "#81a441"
+    },
+    "duet": {
+      "sheet": "frames/duet.png",
+      "desk_still": "frames/duet-desk.png",
+      "tint": "#dd7740"
+    }
+  },
+  "notes": {
+    "stairs": "Use path coordinates in the app to move vertically and horizontally; frames are foot motions only. Reverse the path to descend, set facing to direction of travel.",
+    "deskWork": "Top-layer chair overlap may be adjusted in app. PNGs contain no furniture. For standing still use parent-folder portrait.",
+    "roundtable": "Layer front-edge table mask above sprite if needed; no table drawn in sprites."
+  }
+}
